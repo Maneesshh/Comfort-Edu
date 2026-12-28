@@ -1,7 +1,7 @@
 import { useState } from 'react'
 
 // Edit your business details here
-const SITE = { name: 'Your Consultancy', phone: '+977-XXXXXXXXXX', whatsapp: '97798XXXXXXXX', email: 'info@yourdomain.com', address: 'Your address, Nepal' }
+const SITE = { name: 'Comfort Education Consultancy', phone: '+977-9818059325', whatsapp: '9779818059325', email: 'educomfort05@gmail.com', address: 'New Baneshwor, Nepal' }
 
 const PLACES = {
   Australia: 'Intakes mainly February and July. Popular for IT, nursing, business and hospitality.',
